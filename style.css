@@ -57,6 +57,8 @@ main{
 .Qoute{
     color: #231942;
 }
+
+
 .qoute_card{
     width: fit-content;
     max-width: 100svw;
@@ -68,12 +70,21 @@ main{
     -moz-border-radius: 20px;
     -ms-border-radius: 20px;
     -o-border-radius: 20px;
+    height: 500px;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     gap: 15px;
     box-shadow: 0px 0px 5px rgb(156, 155, 155);
 }
-
+.change{
+    border-radius: 5px;
+    padding: 15px;
+    background-color: #be95c4;
+    color: #231942;
+    font-weight: bolder;
+    margin: 10px 0 0 10px;
+}
 
 footer{
     background-color: #be95c4;

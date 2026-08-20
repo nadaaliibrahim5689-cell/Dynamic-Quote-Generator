@@ -19,7 +19,10 @@ r.onload= function(){
         `
     }
 }
-
+let btn=document.querySelector('.change')
+btn.addEventListener("click",() =>{
 let randomValue= Math.ceil(Math.random()*1200)
+
 r.open("GET",`https://dummyjson.com/quotes/${randomValue}`,true);
 r.send()
+});
